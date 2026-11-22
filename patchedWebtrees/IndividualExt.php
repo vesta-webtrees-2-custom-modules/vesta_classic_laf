@@ -194,6 +194,13 @@ class IndividualExt extends Individual {
         //anyway the more common case seems to be the one where you want all parts as preferred name
         $full = preg_replace('/([^ >\x{200C}]*)\*/u', '<span class="starredname">\\1</span>', $full);
 
+        //[2026/10] functionality moved here because names array is accessed directly (not via fullName()) e.g. in lists
+        //[RC] adjusted: logic is configurable
+        $handler = \Vesta\VestaUtils::get(IndividualNameHandler::class);
+
+        $full = $handler->addBadges($full, $this->tree(), $this->gedcom);
+        $full = $handler->addXref($full, $this->xref());
+        
         // Remove prefered-name indicater - they don’t go in the database
         $GIVN   = str_replace('*', '', $GIVN);
         $fullNN = str_replace('*', '', $fullNN);
@@ -223,6 +230,7 @@ class IndividualExt extends Individual {
         }
     }
 
+    /*
     public function fullName(): string
     {
         //[RC] adjusted: logic is configurable
@@ -233,4 +241,5 @@ class IndividualExt extends Individual {
         $full = $handler->addXref($full, $this->xref());
         return $full;
     }
+    */
 }
