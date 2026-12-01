@@ -162,7 +162,12 @@ class GedcomEditServiceExt2 extends GedcomEditService
         bool $hiddenViaOccurrences): bool {
 
         $r = new ReflectionMethod(parent::class, 'isHiddenTag');
-        $r->setAccessible(true);
+        
+        //Issue #182
+        //deprecated, may cause exception, in any case:
+        //ReflectionMethod::invoke() works on a non-public method without this since PHP 8.1.
+        //$r->setAccessible(true);
+        
         $originalRet = $hiddenViaOccurrences || $r->invokeArgs($this, [$tag]);
 
         //error_log("hidden? " . $tag . '=' . $originalRet);
