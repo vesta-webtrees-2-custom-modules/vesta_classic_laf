@@ -785,7 +785,7 @@ class ClassicLAFModule extends AbstractModule implements
                 'Placeholder [added by Vesta]',
                 'An initial placeholder to promote this feature - just delete it!',
                 '/.*/',
-                '<span class="wt-icon-help vesta-badge-alert" style="cursor: pointer;" title="Name badges, like this one, are a Vesta feature: Configure them in the module preferences of Vesta Classic Look & Feel!"><i class="fa-solid fa-question-circle fa-fw" aria-hidden="true"></i></span>',
+                '<span class="wt-icon-help vesta-badge-alert" style="cursor: pointer;" title="Name badges, like this one, are a Vesta feature: Configure them in the module preferences of Vesta Classic Look &amp; Feel!"><i class="fa-solid fa-question-circle fa-fw" aria-hidden="true"></i></span>',
                 '0',
                 true,
                 null,
