@@ -930,7 +930,7 @@ class ClassicLAFModule extends AbstractModule implements
                     if (preg_match($nameBadge->regex, $gedcom, $match)) {
                         if (array_key_exists(1,$match)) {
                             $ref = $match[1];
-                            $badge = str_replace('<ref/>',$ref,$nameBadge->snippet);
+                            $badge = str_replace('<ref/>', e($ref), $nameBadge->snippet);
                         } else {
                             $badge = $nameBadge->snippet;
                         }
