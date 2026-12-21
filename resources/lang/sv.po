@@ -8,275 +8,310 @@ msgstr ""
 "Project-Id-Version: vesta 1.0\n"
 "Report-Msgid-Bugs-To: ric@richard-cissee.de\n"
 "POT-Creation-Date: 2025-05-10 14:21+0200\n"
-"PO-Revision-Date: 2022-11-05 12:39+0000\n"
-"Last-Translator: Richard Cissée <ric@richard-cissee.de>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/vesta-webtrees-custom-modules/vesta-classic-look-and-feel/sv/>\n"
+"PO-Revision-Date: 2026-12-21 06:36+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/vesta-webtrees-"
+"custom-modules/vesta-classic-look-and-feel/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.14.2\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: resources/views/modals/config-gedcom-field.phtml:37
 #, php-format
 msgid "'Multi-fact dialogs' refers to: All edit dialogs for new individuals, and the Vesta-specific dialog '%1$s'."
 msgstr ""
+"”Dialoger för flera uppgifter” avser alla redigeringsdialoger för nya "
+"personer och den Vesta-specifika dialogen ”%1$s”."
 
 #: resources/views/admin/badges/edit.phtml:46
 msgid "A label, for reference within the control panel only."
-msgstr ""
+msgstr "En beteckning som bara används som referens i kontrollpanelen."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:23 ClassicLAFModuleTrait.php:28
 msgid "A module adjusting all themes and other features, providing a look & feel closer to the webtrees 1.x version."
 msgstr ""
+"En modul som anpassar alla teman och andra funktioner för att ge ett "
+"utseende och en känsla som ligger närmare webtrees 1.x."
 
 #: resources/views/admin/badges/edit.phtml:139
 msgid "A name badge can be displayed on just one of the family trees, or on all the family trees."
-msgstr ""
+msgstr "En namnmärkning kan visas i ett enda släktträd eller i alla släktträd."
 
 #: resources/views/admin/badges/edit.phtml:60
 msgid "A note, shown within the control panel only."
-msgstr ""
+msgstr "En anteckning som bara visas i kontrollpanelen."
 
 #: ClassicLAFModule.php:776 resources/views/admin/badges/config.phtml:50
 msgid "Add a name badge"
-msgstr ""
+msgstr "Lägg till en namnmärkning"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:79
 msgid "Always expand initially"
-msgstr ""
+msgstr "Fäll alltid ut från början"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:182 ClassicLAFModuleTrait.php:190
 msgid "Append XREFs to names"
-msgstr ""
+msgstr "Lägg XREF efter namnen"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:29
 #, php-format
 msgid "Apply the following setting to '%1$s' within all '%2$s' events, unless the event is configured explicitly:"
 msgstr ""
+"Tillämpa följande inställning på ”%1$s” i alla ”%2$s”-händelser, om inte "
+"händelsen har konfigurerats uttryckligen:"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:85
 #, php-format
 msgid "Attention: This setting currently won't have any effect in your system, because it requires a newer libxml version (at least %1$s)."
 msgstr ""
+"Observera: Inställningen har för närvarande ingen effekt i ditt system "
+"eftersom den kräver en nyare version av libxml (minst %1$s)."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:175
 msgid "Check this option if you prefer not to use a name type in case the respective individual has a single name."
 msgstr ""
+"Markera det här alternativet om du föredrar att utelämna namntyp när "
+"personen bara har ett namn."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:67
 msgid "Check to always expand the first sidebar, rather than the 'Family navigator' sidebar."
 msgstr ""
+"Markera för att alltid fälla ut det första sidofältet i stället för "
+"sidofältet ”Familjenavigator”."
 
 #: resources/views/edit/edit-gedcom-fields-ext.phtml:87
 #: resources/views/modals/config-gedcom-field.phtml:10
 #: resources/views/modals/config-gedcom-field.phtml:11
 #, php-format
 msgid "Configure visibility of GEDCOM tag '%s'"
-msgstr ""
+msgstr "Konfigurera synligheten för GEDCOM-taggen ”%s”"
 
 #: resources/views/edit/edit-gedcom-fields-ext.phtml:123
 msgid "Configure visibility of GEDCOM tags"
-msgstr ""
+msgstr "Konfigurera synligheten för GEDCOM-taggar"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:99
 msgid "Crop Thumbnails"
-msgstr ""
+msgstr "Beskär miniatyrbilder"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:119
 msgid "Custom prefixes"
-msgstr ""
+msgstr "Anpassade prefix"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:191
 msgid "Display a family's XREF after the family label."
-msgstr ""
+msgstr "Visa en familjs XREF efter familjens beteckning."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:91
 msgid "Display all edit dialogs using a more compact layout, which also omits the standard header and footer."
 msgstr ""
+"Visa alla redigeringsdialoger i en kompaktare layout utan standardhuvud och "
+"standardfot."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:183
 msgid "Display an individual's XREF after the name."
-msgstr ""
+msgstr "Visa en persons XREF efter namnet."
 
 #: resources/views/admin/badges/edit.phtml:111
 msgid "Display in front of name"
-msgstr ""
+msgstr "Visa före namnet"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:164
 msgid "Display nicknames before surnames"
-msgstr ""
+msgstr "Visa smeknamn före efternamn"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:88
 msgid "Edit dialogs"
-msgstr ""
+msgstr "Redigeringsdialoger"
 
 #: resources/views/family-page-menu.phtml:88
 #: resources/views/individual-page-menu.phtml:128
 #: resources/views/modals/config-gedcom-field.phtml:37
 msgid "Edit main facts and events"
-msgstr ""
+msgstr "Redigera huvudsakliga uppgifter och händelser"
 
 #: ClassicLAFModule.php:788
 msgid "Edit the name badge"
-msgstr ""
+msgstr "Redigera namnmärkningen"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:66
 msgid "Expand first sidebar"
-msgstr ""
+msgstr "Fäll ut det första sidofältet"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:78
 msgid "Expand initially if name has note or source"
-msgstr ""
+msgstr "Fäll ut från början om namnet har en anteckning eller källa"
 
 #: resources/views/admin/badges/edit.phtml:85
 msgid "HTML snippet"
-msgstr ""
+msgstr "HTML-kodavsnitt"
 
 #: resources/views/admin/badges/edit.phtml:93
 msgid "HTML snippet to be displayed after the name, e.g. a small image."
-msgstr ""
+msgstr "HTML-kodavsnitt som visas efter namnet, till exempel en liten bild."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:165
 msgid "Handle nicknames as in webtrees 1.x, i.e. show them before the surname."
 msgstr ""
+"Hantera smeknamn som i webtrees 1.x, det vill säga visa dem före efternamnet."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:97
 msgid "Image Thumbnails"
-msgstr ""
+msgstr "Miniatyrbilder"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:159
 msgid "In a family tree, each record has an internal reference number (called an \"XREF\") such as \"F123\" or \"R14\". You can choose the prefix that will be used whenever new XREFs are created."
 msgstr ""
+"I ett släktträd har varje post ett internt referensnummer (ett ”XREF”), till "
+"exempel ”F123” eller ”R14”. Du kan välja vilket prefix som ska användas när "
+"nya XREF skapas."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:47
 msgid "Individual page"
-msgstr ""
+msgstr "Personsida"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:72
 msgid "Individual page: Name blocks"
-msgstr ""
+msgstr "Personsida: Namnblock"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:197
 msgid "Layout"
-msgstr ""
+msgstr "Layout"
 
 #: resources/views/admin/badges/config.phtml:63
 #: resources/views/admin/badges/edit.phtml:38
 msgid "Name badge"
-msgstr ""
+msgstr "Namnmärkning"
 
 #: ClassicLAFModule.php:567 ClassicLAFModule.php:631
 #: resources/views/admin/badges/config.phtml:56
 #: resources/views/admin/badges/edit.phtml:29
 msgid "Name badges"
-msgstr ""
+msgstr "Namnmärkningar"
 
 #: ClassicLAFModule.php:568 resources/views/admin/badges/config.phtml:30
 msgid "Name badges are HTML snippets, e.g. small images, displayed after an individual's name."
 msgstr ""
+"Namnmärkningar är HTML-kodavsnitt, till exempel små bilder, som visas efter "
+"en persons namn."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:80
 msgid "Name blocks are always expandable/collapsible regardless of this setting."
-msgstr ""
+msgstr "Namnblock kan alltid fällas ut och in oavsett den här inställningen."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:171
 msgid "Name type presets"
-msgstr ""
+msgstr "Förval för namntyp"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:77
 msgid "Never expand initially"
-msgstr ""
+msgstr "Fäll aldrig ut från början"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:162
 msgid "Nicknames"
-msgstr ""
+msgstr "Smeknamn"
 
 #: resources/views/admin/badges/edit.phtml:76
 msgid "Note that currently there is no way to match on linked objects, such as the type of a media object."
 msgstr ""
+"Observera att det för närvarande inte går att matcha länkade objekt, till "
+"exempel typen av medieobjekt."
 
 #: resources/views/admin/tags-ext.phtml:29
 #, php-format
 msgid "Note that in addition to the configuration options below, %1$s allows you to configure the visibility of each specific tag in detail, as described %2$s."
 msgstr ""
+"Utöver inställningarna nedan låter %1$s dig konfigurera synligheten för "
+"varje enskild tagg i detalj, enligt beskrivningen %2$s."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:166
 msgid "Note that this doesn't affect GEDCOM name fields that already include a nickname, i.e. you may always position the nickname explicitly for specific names."
 msgstr ""
+"Observera att detta inte påverkar GEDCOM-namnfält som redan innehåller ett "
+"smeknamn. Du kan alltså alltid placera smeknamnet uttryckligen i enskilda "
+"namn."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:37
 msgid "Overall width"
-msgstr ""
+msgstr "Total bredd"
 
 #: resources/views/admin/badges/edit.phtml:67
 msgid "Regex"
-msgstr ""
+msgstr "Reguljärt uttryck"
 
 #: resources/views/admin/badges/edit.phtml:75
 msgid "Regular expression (PCRE2 syntax including slashes as delimiters) to match an individual's raw gedcom data."
 msgstr ""
+"Reguljärt uttryck (PCRE2-syntax med snedstreck som avgränsare) för att "
+"matcha en persons rådata i GEDCOM."
 
 #: resources/views/admin/badges/config.phtml:33
 msgid "See the initial name badges for examples."
-msgstr ""
+msgstr "Se de ursprungliga namnmärkningarna för exempel."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:55
 #, php-format
 msgid "Several adjustments - See %1$s for details."
-msgstr ""
+msgstr "Flera justeringar. Se %1$s för mer information."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:173
 msgid "Skip name type preset for single names"
-msgstr ""
+msgstr "Hoppa över förvald namntyp för ensamma namn"
 
 #: resources/views/admin/badges/edit.phtml:77
 msgid "Syntactically invalid regex expressions will be silently ignored."
-msgstr ""
+msgstr "Reguljära uttryck med ogiltig syntax ignoreras utan meddelande."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:40
 msgid "The standard layout centers most pages, wasting a lot of space especially on wide displays. This option allows to use most of the available space."
 msgstr ""
+"Standardlayouten centrerar de flesta sidor och lämnar mycket utrymme "
+"oanvänt, särskilt på breda skärmar. Det här alternativet låter dig utnyttja "
+"större delen av utrymmet."
 
 #: resources/views/admin/badges/config.phtml:31
 msgid "They are selected based on regular expressions matching an individual's raw gedcom data."
 msgstr ""
+"De väljs ut med reguljära uttryck som matchar en persons rådata i GEDCOM."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:92
 msgid "This only affects standard and specific custom themes."
-msgstr ""
+msgstr "Detta påverkar bara standardteman och vissa anpassade teman."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:39
@@ -286,85 +321,100 @@ msgstr "Använd tillgängligt utrymme"
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:53 ClassicLAFModuleTrait.php:90
 msgid "Use compact layout"
-msgstr ""
+msgstr "Använd kompakt layout"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:54
 msgid "Use compact layout except for names"
-msgstr ""
+msgstr "Använd kompakt layout utom för namn"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:120
 msgid "Use custom prefixes for XREFs as in webtrees 1.x, instead of prefixing all XREFs with 'X'."
 msgstr ""
+"Använd anpassade prefix för XREF som i webtrees 1.x i stället för att lägga "
+"prefixet ”X” framför alla XREF."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:52
 msgid "Use original layout"
-msgstr ""
+msgstr "Använd ursprunglig layout"
 
 #: resources/views/admin/badges/edit.phtml:94
 #, php-format
 msgid "Use the pseudo-tag '%s' as a back reference to the first captured parenthesized subpattern in the regex."
 msgstr ""
+"Använd pseudotaggen ”%s” som bakåtreferens till det första fångade "
+"delmönstret inom parentes i det reguljära uttrycket."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:100
 msgid "Webtrees crops thumbnails in order to produce images with a consistent width and height. This is problematic if you have images of individals with a non-standard aspect ratio, where the head of the respective person is not centered and may therefore be cut off. Deselect this option to handle these cases."
 msgstr ""
+"Webtrees beskär miniatyrbilder så att de får samma bredd och höjd. Det kan "
+"bli problem om bilder av personer har ovanliga proportioner och personens "
+"huvud inte är centrerat och därför riskerar att beskäras. Avmarkera "
+"alternativet för att hantera sådana fall."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:174
 msgid "When adding new parents, spouses or children, webtrees presets the name type to 'birth name'."
 msgstr ""
+"När du lägger till nya föräldrar, makar eller barn anger webtrees ”"
+"födelsenamn” som namntyp."
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:117
 msgid "XREF prefixes"
-msgstr ""
+msgstr "XREF-prefix"
 
 #. I18N: Module Configuration
 #: ClassicLAFModuleTrait.php:180 ClassicLAFModuleTrait.php:188
 msgid "XREFs"
-msgstr ""
+msgstr "XREF"
 
 #: resources/views/admin/badges/config.phtml:32
 msgid "You can use them to highlight individuals, in charts and elsewhere, via different criteria, such as: Individuals belonging to a group defined via a shared note, having a sourced birth event, having a specific occupation, having a burial with a linked image, etc."
 msgstr ""
+"Du kan använda dem för att framhäva personer i diagram och på andra ställen "
+"enligt olika kriterier, till exempel personer som tillhör en grupp "
+"definierad av en delad anteckning, har en födelsehändelse med källa, har ett "
+"visst yrke eller har en begravning med en länkad bild."
 
 #: resources/views/admin/tags-ext.phtml:26
 msgid "here"
-msgstr ""
+msgstr "här"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:11
 #: resources/views/edit/config-gedcom-field-edit-control.phtml:11
 msgid "hide always"
-msgstr ""
+msgstr "dölj alltid"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:14
 #: resources/views/edit/config-gedcom-field-edit-control.phtml:14
 msgid "hide in multi-fact dialogs, show and expand subtags otherwise"
 msgstr ""
+"dölj i dialoger för flera uppgifter, visa och fäll annars ut undertaggar"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:12
 #: resources/views/edit/config-gedcom-field-edit-control.phtml:12
 msgid "hide in multi-fact dialogs, show otherwise"
-msgstr ""
+msgstr "dölj i dialoger för flera uppgifter, visa annars"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:10
 msgid "no adjustment"
-msgstr ""
+msgstr "ingen justering"
 
 #: resources/views/edit/config-gedcom-field-edit-control.phtml:10
 msgid "no adjustment (use setting for all events as shown below)"
-msgstr ""
+msgstr "ingen justering (använd inställningen för alla händelser enligt nedan)"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:16
 #: resources/views/edit/config-gedcom-field-edit-control.phtml:16
 msgid "show always"
-msgstr ""
+msgstr "visa alltid"
 
 #: resources/views/edit/config-gedcom-field-edit-control-2.phtml:18
 #: resources/views/edit/config-gedcom-field-edit-control.phtml:18
 msgid "show and expand subtags always"
-msgstr ""
+msgstr "visa och fäll alltid ut undertaggar"
